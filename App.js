@@ -67,6 +67,8 @@ if(!search.trim()){
           {show.image &&(<img src={show.image.medium} alt={show.name} style={{width:"50%",borderRadius:"8px"}}></img>
   )} 
         {show.name}
+        {show.rating}
+{show.status}
        </div>
     ))}
     </div> 
