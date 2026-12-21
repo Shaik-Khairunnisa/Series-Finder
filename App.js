@@ -66,9 +66,9 @@ if(!search.trim()){
        <div key={show.id}>
           {show.image &&(<img src={show.image.medium} alt={show.name} style={{width:"50%",borderRadius:"8px"}}></img>
   )} 
-        {show.name}
-        {show.rating}
-{show.status}
+     <p>Name: {show.name}</p> 
+      <p>Rating: {show.rating.average}</p> 
+      <p>Status:{show.status}</p>
        </div>
     ))}
     </div> 
